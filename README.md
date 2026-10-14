@@ -32,14 +32,8 @@ I believe in **clean syntax**, **elegant logic**, and the sacred power of the **
 </p>
 
 # 🗺️ Activity Map — My Grand Line Journey
-<a href="https://github.com/npshetty25/github-readme-activity-graph#gh-light-mode-only">
- <img src="https://github-readme-activity-graph.vercel.app/graph?username=npshetty25&theme=react&area=true&hide_border=true#gh-light-mode-only" width="100%">
-</a>
-<a href="https://github.com/npshetty25/github-readme-activity-graph#gh-dark-mode-only">
- <img src="https://github-readme-activity-graph.vercel.app/graph?username=npshetty25&theme=dracula&area=true&hide_border=true#gh-dark-mode-only" width="100%">
-</a>
+(https://github-readme-activity-graph.vercel.app/graph?username=npshetty25&theme=dracula)](https://github.com/npshetty25/github-readme-activity-graph)
 </p>
-
 
 ---
 ## 🌐 Let's Connect
