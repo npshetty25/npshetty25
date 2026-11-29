@@ -49,3 +49,5 @@ I believe in **clean syntax**, **elegant logic**, and the sacred power of the **
 Or just drop a ⭐ on a repo — we’ll call it even 😉
 
 ---
+
+[![npshetty25's 2026 on GitHub](https://gitshine.com/api/wrapped-og?username=npshetty25&year=2026)](https://gitshine.com/wrapped/npshetty25)
