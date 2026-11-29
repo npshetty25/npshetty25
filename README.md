@@ -51,3 +51,5 @@ Or just drop a ⭐ on a repo — we’ll call it even 😉
 ---
 
 [![npshetty25's 2026 on GitHub](https://gitshine.com/api/wrapped-og?username=npshetty25&year=2026)](https://gitshine.com/wrapped/npshetty25)
+
+[![npshetty25's GitHub stats](https://gitshine.com/card/npshetty25?layout=languages)](https://gitshine.com/stats/npshetty25)
