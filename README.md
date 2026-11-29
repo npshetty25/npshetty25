@@ -26,7 +26,8 @@ I believe in **clean syntax**, **elegant logic**, and the sacred power of the **
   <img src="https://streak-stats.demolab.com/?user=npshetty25&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak" />
 </p>
 <p align="center">
-      <a href="https://github.com/npshetty25"><img alt="Al Siam's Top Languages" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=alsiam&langs_count=8&layout=compact&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192px" width="49.5%"/></a>
+     
+[![npshetty25's GitHub stats](https://gitshine.com/card/npshetty25?layout=languages)](https://gitshine.com/stats/npshetty25)
   <br/>
 
 </p>
@@ -52,6 +53,5 @@ Or just drop a ⭐ on a repo — we’ll call it even 😉
 
 [![npshetty25's 2026 on GitHub](https://gitshine.com/api/wrapped-og?username=npshetty25&year=2026)](https://gitshine.com/wrapped/npshetty25)
 
-[![npshetty25's GitHub stats](https://gitshine.com/card/npshetty25?layout=languages)](https://gitshine.com/stats/npshetty25)
 
 [![npshetty25's GitHub stats](https://gitshine.com/card/npshetty25?theme=dracula&layout=sky)](https://gitshine.com/stats/npshetty25)
